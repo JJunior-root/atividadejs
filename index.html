@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html>
+<head>
+<meta charset="UTF-8">
+<title>Tabelas Dinâmicas</title>
+
+<style>
+table{
+    border-collapse: collapse;
+    margin-top:20px;
+}
+
+td{
+    border:1px solid black;
+    width:30px;
+    height:30px;
+    text-align:center;
+}
+</style>
+
+</head>
+
+<body>
+
+<h2>Gerar Tabela com Padrão</h2>
+
+Digite o valor de n:
+<input type="number" id="valorN">
+<button onclick="gerarTabela()">Gerar</button>
+
+<div id="resultado"></div>
+
+<script>
+
+function gerarTabela(){
+
+let n = document.getElementById("valorN").value
+let tabela = "<table>"
+
+for(let i = 1; i <= n; i++){
+
+    tabela += "<tr>"
+
+    for(let j = 1; j <= n; j++){
+
+        tabela += "<td>" + j + "</td>"
+
+    }
+
+    tabela += "</tr>"
+
+}
+
+tabela += "</table>"
+
+document.getElementById("resultado").innerHTML = tabela
+
+}
+
+</script>
+
+</body>
+</html>
